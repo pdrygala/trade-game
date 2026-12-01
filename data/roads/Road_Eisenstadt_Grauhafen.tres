@@ -6,7 +6,7 @@
 
 [resource]
 script = ExtResource("1_ch0b2")
-town_A = ExtResource("2_ncaui")
-town_B = ExtResource("3_eqycj")
+settlement_a = ExtResource("2_ncaui")
+settlement_b = ExtResource("3_eqycj")
 hours_of_travel = 12
 metadata/_custom_type_script = "uid://cpk1lduufxs4u"

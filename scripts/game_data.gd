@@ -2,9 +2,11 @@ extends Node
 
 const GOODS_DIR: String = "res://data/goods/"
 const SETTLEMENTS_DIR: String = "res://data/settlements/"
+const ROADS_DIR: String = "res://data/roads/"
 
 var goods_list: Array[GoodsData] = []
 var settlements_list: Array[SettlementData] = []
+var roads_list: Array[RoadData] = []
 var goods: Dictionary = {}
 var settlements: Dictionary = {}
 
@@ -12,6 +14,7 @@ var settlements: Dictionary = {}
 func _ready() -> void:
 	load_resources(GOODS_DIR, goods_list)
 	load_resources(SETTLEMENTS_DIR, settlements_list)
+	load_resources(ROADS_DIR,roads_list)
 	load_goods()
 	load_settlements()
 
