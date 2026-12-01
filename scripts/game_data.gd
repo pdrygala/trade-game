@@ -9,6 +9,7 @@ var settlements_list: Array[SettlementData] = []
 var roads_list: Array[RoadData] = []
 var goods: Dictionary = {}
 var settlements: Dictionary = {}
+var roads: Dictionary = {}
 
 
 func _ready() -> void:
@@ -17,6 +18,7 @@ func _ready() -> void:
 	load_resources(ROADS_DIR,roads_list)
 	load_goods()
 	load_settlements()
+	load_roads()
 
 
 static func load_resources(path: String, list: Array) -> void:
@@ -59,3 +61,11 @@ func load_settlements() -> void:
 			push_error("Duplicated value %s in settlements_list" % [town.name])
 			break
 		settlements[town.name] = town
+
+
+func load_roads() -> void:
+	for road in roads_list:
+		if road == null:
+			push_error("Empty value in roads_list")
+			break
+		roads[road.settlement_a.name][road.settlement_b.name] = road.hours_of_travel
