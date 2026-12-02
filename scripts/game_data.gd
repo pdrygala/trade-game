@@ -68,4 +68,4 @@ func load_roads() -> void:
 		if road == null:
 			push_error("Empty value in roads_list")
 			break
-		roads[road.settlement_a.name][road.settlement_b.name] = road.hours_of_travel
+		roads[road.settlement_a.name]=road.settlement_b.name
